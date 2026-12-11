@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All students</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>#</td>
+            <td>f_name</td>
+            <td>L_name</td>
+            <td>phone</td>
+        </tr>
+        {% for s in stu %}
+        <tr>
+            <td>{{s.pk}}</td>
+            <td>{{s.first_name}}</td>
+            <td>{{s.last_name}}</td>
+            <td>{{s.phone}}</td>
+            <td>{{s.age}}</td>
+            <td><a href="{% url "update" %}">Update</a></td>
+        </tr>   
+        {% endfor %}
+    </table>
+    <a href="{% url "add" %}">Add student</a>
+</body>
+</html>

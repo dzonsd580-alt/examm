@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static url "css/update.css" %}">
+    <title>Update</title>
+</head>
+<body>
+    <form method='post'>
+
+       <input type="text" name="first_name" id="" placeholder='{{stu.first_name}}'>
+
+       <input type="text" name='last_name' placeholder='{{stu.last_name}}'>
+        
+        <input type="text" placeholder='{{stu.phone}}'>
+
+    </form>
+    <button type="submit">update all</button>
+    <a href="{% url "home" %}">Back</a>
+</body>
+</html>
