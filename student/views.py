@@ -25,7 +25,7 @@ def update_info(request, pk):
         studs.phone=request.POST.get('phone')
         studs.save()
         return redirect('home')
-    return render(request , 'list.html', {'stu':studs})
+    return render(request , 'update.html', {'stu':studs})
 
 
 def delete_info(request,pk):
